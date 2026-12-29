@@ -1,0 +1,16 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Hasła i klucze
+.env
+.env.*
+*.pem
+*.key
+
+# Ustawienia prywatne Claude Code
+.claude/settings.local.json
+.claude/worktrees/
+
+# Pliki generowane przez narzędzia
+node_modules/
